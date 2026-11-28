@@ -13,7 +13,7 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Active: 76 | Inactive: 57**
+**Total: 133 | Active: 75 | Inactive: 58**
 
 Active means enabled in the playlist. Last updated shows when the current stream URL was added or changed in the playlist, in Dhaka time.
 
@@ -65,7 +65,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 44 | Colors Bangla HD | Indian Bangla | 🟢 Active | 06 Oct 2026, 07:51 AM |
 | 45 | Colors Bangla Cinema | Indian Bangla | 🟢 Active | 01 Oct 2026, 08:30 AM |
 | 46 | Enter 10 Bangla | Indian Bangla | 🔴 Inactive | 15 Sep 2026, 05:40 PM |
-| 47 | Jalsha Movies | Indian Bangla | 🔴 Inactive | 26 Nov 2026, 08:03 PM |
+| 47 | Jalsha Movies | Indian Bangla | 🟢 Active | 26 Nov 2026, 08:03 PM |
 | 48 | Ruposhi Bangla | Indian Bangla | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 49 | Star Jalsha HD | Indian Bangla | 🟢 Active | 15 Sep 2026, 05:49 PM |
 | 50 | Sangeet Bangla | Indian Bangla | 🟢 Active | 15 Sep 2026, 05:49 PM |
@@ -81,11 +81,11 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 60 | Sony Entertainment HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 61 | Sony Max HD | Hindi | 🟢 Active | 26 Nov 2026, 09:50 PM |
 | 62 | Star Gold HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 63 | Star Gold 2 | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
+| 63 | Star Gold 2 | Hindi | 🔴 Inactive | 15 Sep 2026, 05:49 PM |
 | 64 | Star Gold Select HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 65 | Star Plus HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 66 | UTV Action | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 67 | Zee Action | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
+| 67 | Zee Action | Hindi | 🔴 Inactive | 15 Sep 2026, 05:49 PM |
 | 68 | Zee Cinema HD | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
 | 69 | Zee TV HD | Hindi | 🟢 Active | 05 Oct 2026, 05:52 PM |
 | 70 | Zoom | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |

@@ -13,7 +13,7 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Active: 75 | Inactive: 58**
+**Total: 133 | Active: 77 | Inactive: 56**
 
 Active means enabled in the playlist. Last updated shows when the current stream URL was added or changed in the playlist, in Dhaka time.
 
@@ -38,7 +38,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 17 | My TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 18 | NTV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:04 PM |
 | 19 | Rajdhani TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
-| 20 | RTV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:06 PM |
+| 20 | RTV | Bangladesh | 🟢 Active | 29 Nov 2026, 12:08 AM |
 | 21 | Rupashi Bangla TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:25 PM |
 | 22 | Nexus TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 23 | Duronto TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
@@ -85,7 +85,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 64 | Star Gold Select HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 65 | Star Plus HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 66 | UTV Action | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 67 | Zee Action | Hindi | 🔴 Inactive | 15 Sep 2026, 05:49 PM |
+| 67 | Zee Action | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
 | 68 | Zee Cinema HD | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
 | 69 | Zee TV HD | Hindi | 🟢 Active | 05 Oct 2026, 05:52 PM |
 | 70 | Zoom | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |

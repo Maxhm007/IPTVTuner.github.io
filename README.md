@@ -109,7 +109,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 88 | Discovery Asia | Infotainment | 🔴 Inactive | 15 Sep 2026, 05:40 PM |
 | 89 | Discovery SCI | Infotainment | 🔴 Inactive | 15 Sep 2026, 05:40 PM |
 | 90 | MY119:FOOD NTWK HD | Infotainment | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 91 | History Tv HD | Infotainment | 🟢 Active | 15 Sep 2026, 05:40 PM |
+| 91 | History Tv HD | Infotainment | 🟢 Active | 29 Nov 2026, 02:55 AM |
 | 92 | National Geographic | Infotainment | 🔴 Inactive | 15 Sep 2026, 05:40 PM |
 | 93 | Nat Geo Wild (Hindi) | Infotainment | 🔴 Inactive | 15 Sep 2026, 05:40 PM |
 | 94 | NatGeo People | Infotainment | 🟢 Active | 15 Sep 2026, 05:40 PM |

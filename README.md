@@ -13,7 +13,7 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Active: 77 | Inactive: 56**
+**Total: 133 | Active: 78 | Inactive: 55**
 
 Active means enabled in the playlist. Last updated shows when the current stream URL was added or changed in the playlist, in Dhaka time.
 
@@ -81,7 +81,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 60 | Sony Entertainment HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 61 | Sony Max HD | Hindi | 🟢 Active | 26 Nov 2026, 09:50 PM |
 | 62 | Star Gold HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 63 | Star Gold 2 | Hindi | 🔴 Inactive | 15 Sep 2026, 05:49 PM |
+| 63 | Star Gold 2 | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
 | 64 | Star Gold Select HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 65 | Star Plus HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 66 | UTV Action | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |

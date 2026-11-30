@@ -13,7 +13,7 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Active: 77 | Inactive: 56**
+**Total: 133 | Active: 78 | Inactive: 55**
 
 Active means enabled in the playlist. Last updated shows when the current stream URL was added or changed in the playlist, in Dhaka time.
 
@@ -35,7 +35,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 14 | Jamuna TV | Bangladesh | 🟢 Active | 27 Nov 2026, 12:40 AM |
 | 15 | Maasranga TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 16 | Mohona TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:04 PM |
-| 17 | My TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:06 PM |
+| 17 | My TV | Bangladesh | 🟢 Active | 30 Nov 2026, 08:00 AM |
 | 18 | NTV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:04 PM |
 | 19 | Rajdhani TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 20 | RTV | Bangladesh | 🟢 Active | 29 Nov 2026, 12:08 AM |

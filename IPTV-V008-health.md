@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-11-30T02:42:24+00:00
+- Updated: 2026-11-30T07:48:15+00:00
 - Total channels: 133
-- Active: 78
-- Inactive: 55
+- Active: 77
+- Inactive: 56
 - Active but uncertain from GitHub runner: 34
 - Checked this run: 133
-- Inactivated: 0
+- Inactivated: 1
 - Reactivated: 0
 - Replaced: 0
 
@@ -22,6 +22,7 @@
 - NASA TV — reason=segment-http-404, policy=actionable
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
+- Jalsha Movies — reason=http-404, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable
 - Zee Bangla Cinema — reason=http-404, policy=actionable
 - AXN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

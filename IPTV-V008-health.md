@@ -1,13 +1,13 @@
 # IPTV V008 Health
 
-- Updated: 2026-11-30T20:33:24+00:00
+- Updated: 2026-12-01T02:59:02+00:00
 - Total channels: 133
-- Active: 78
-- Inactive: 55
-- Active but uncertain from GitHub runner: 35
+- Active: 77
+- Inactive: 56
+- Active but uncertain from GitHub runner: 37
 - Checked this run: 133
-- Inactivated: 0
-- Reactivated: 1
+- Inactivated: 1
+- Reactivated: 0
 - Replaced: 0
 
 ## Inactive channels
@@ -15,6 +15,7 @@
 - ATN Islamic — reason=http-404, policy=actionable
 - Boishakhi TV — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
+- Channel S — reason=http-404, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable

@@ -23,7 +23,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 2 | ATN Bangla | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 3 | ATN Islamic | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:28 PM |
 | 4 | Bangla Vision | Bangladesh | 🟢 Active | 15 Sep 2026, 05:04 PM |
-| 5 | Boishakhi TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:06 PM |
+| 5 | Boishakhi TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 6 | Channel I | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:25 PM |
 | 7 | Channel S | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:25 PM |
 | 8 | DBC News | Bangladesh | 🟢 Active | 26 Nov 2026, 09:41 PM |
@@ -81,7 +81,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 60 | Sony Entertainment HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 61 | Sony Max HD | Hindi | 🟢 Active | 26 Nov 2026, 09:50 PM |
 | 62 | Star Gold HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 63 | Star Gold 2 | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
+| 63 | Star Gold 2 | Hindi | 🔴 Inactive | 15 Sep 2026, 05:49 PM |
 | 64 | Star Gold Select HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 65 | Star Plus HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 66 | UTV Action | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |

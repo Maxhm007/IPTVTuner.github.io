@@ -17,7 +17,7 @@ Live playlist:
 
 **Last completed check (Dhaka):** 03 Dec 2026, 06:55 PM.
 
-Verified working means confirmed in the last available check; Unverified means enabled but not confirmed. Last link change comes from playlist history, not routine checks. Times are in Dhaka.
+Verified working means confirmed in the last available check; Unverified means enabled but not confirmed. Watch links open external players and are not part of the M3U. Last link change comes from playlist history, not routine checks. Times are in Dhaka.
 
 | # | Channel | Category | Status | Last link change | Last checked |
 | ---: | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ Verified working means confirmed in the last available check; Unverified means e
 | 3 | ATN Islamic | Bangladesh | Offline | 15 Sep 2026, 05:28 PM | 03 Dec 2026, 06:54 PM |
 | 4 | Bangla Vision | Bangladesh | Verified working | 15 Sep 2026, 05:04 PM | 03 Dec 2026, 06:55 PM |
 | 5 | Boishakhi TV | Bangladesh | Unverified | 15 Sep 2026, 05:06 PM | 03 Dec 2026, 06:55 PM |
-| 6 | Channel I | Bangladesh | Offline | 15 Sep 2026, 05:25 PM | 03 Dec 2026, 06:54 PM |
+| 6 | Channel I · [Watch on YouTube](https://www.youtube.com/channel/UCA9CI-VL_LzlIROr2_n4iqA/live) · [Broadcaster’s live page](https://channeli.us/live/) | Bangladesh | Offline | 15 Sep 2026, 05:25 PM | 03 Dec 2026, 06:54 PM |
 | 7 | Channel S | Bangladesh | Verified working | 15 Sep 2026, 05:25 PM | 03 Dec 2026, 06:55 PM |
 | 8 | DBC News | Bangladesh | Verified working | 26 Nov 2026, 09:41 PM | 03 Dec 2026, 06:55 PM |
 | 9 | Deshi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 03 Dec 2026, 06:55 PM |

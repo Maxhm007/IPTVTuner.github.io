@@ -427,7 +427,7 @@ def state_for(state, entry):
     return key, rec
 
 
-def write_report(path, entries, state, stats):
+def write_report(path, entries, state, stats, approved):
     active = sum(1 for e in entries if not e["inactive"])
     uncertain = sum(1 for r in state["channels"].values() if r.get("probe_status") in {"uncertain", "reachable"} and r.get("status") == "active")
     lines = ["# IPTV V008 Health", "", f"- Updated: {now_iso()}", f"- Total channels: {len(entries)}",
@@ -443,7 +443,8 @@ def write_report(path, entries, state, stats):
     else:
         for e in dead:
             rec = state["channels"].get(catalog_key(e), {})
-            policy = "premium-awaiting-approved-free" if is_restricted(e) else "actionable"
+            needs_approval = is_restricted(e) or credential_style(e["url"])
+            policy = "premium-awaiting-approved-free" if needs_approval and not approved_free_url(e, approved) else "actionable"
             lines.append(f"- {e['display']} — reason={rec.get('probe_reason','inactive')}, policy={policy}")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -498,7 +499,8 @@ def heal(playlist, state_dir=None):
 
     def repair_order(index):
         entry = entries[index]
-        if entry["inactive"] and not is_restricted(entry):
+        if (entry["inactive"] and not is_restricted(entry)
+                and not credential_style(entry["url"])):
             name = entry["display"].casefold()
             if name in PRIORITY_OUTAGES:
                 return (0, PRIORITY_OUTAGES.index(name), index)
@@ -511,7 +513,7 @@ def heal(playlist, state_dir=None):
         entry = entries[idx]
         key, rec = state_for(state, entry)
         rec["last_checked"] = now_iso()
-        premium = is_restricted(entry)
+        premium = is_restricted(entry) or (entry["inactive"] and credential_style(entry["url"]))
 
         # Simple premium rule: premium/subscription/pay-TV stays inactive unless an explicitly
         # approved public/free URL is present and passes verification.
@@ -617,7 +619,7 @@ def heal(playlist, state_dir=None):
     latest = parse_playlist(original)
     state.update({"version":4, "last_run":now_iso(), "last_run_checked":len(entries), "total_channels":len(entries)})
     state_path.write_text(json.dumps(state, indent=2, sort_keys=True)+"\n", encoding="utf-8")
-    write_report(report_path, latest, state, stats)
+    write_report(report_path, latest, state, stats, approved)
     if original != playlist_path.read_text(encoding="utf-8"):
         playlist_path.write_text(original, encoding="utf-8")
     active = sum(1 for entry in latest if not entry["inactive"])

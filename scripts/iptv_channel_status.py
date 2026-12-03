@@ -49,6 +49,14 @@ def playlist_url_dates(playlist_path):
 
 PAGE_URL = "https://maxhm007.github.io/IPTVTuner.github.io/"
 REPORT_URL = "https://github.com/Maxhm007/IPTVTuner.github.io/blob/iptv-state/IPTV-V008-health.md"
+# Broadcaster-provided viewing links, not stream URLs. Never export these to the M3U.
+BROWSER_LINKS = {
+    # Listed at https://channeli.us/live/ for the Dhaka broadcast.
+    "id:channeli.bd": (
+        ("Watch on YouTube", "https://www.youtube.com/channel/UCA9CI-VL_LzlIROr2_n4iqA/live"),
+        ("Broadcaster’s live page", "https://channeli.us/live/"),
+    ),
+}
 STALE_AFTER = timedelta(hours=2)
 STATUSES = {
     "working": "Verified working",
@@ -99,7 +107,7 @@ def snapshot(playlist_path, state_path=None):
         status = classify(entry, rec, approved)
         checked = rec.get("last_checked") if status != "unapproved" else None
         rows.append((entry["display"], entry.get("group") or "—", status,
-                     dates.get((key, entry["url"])), checked))
+                     dates.get((key, entry["url"])), checked, BROWSER_LINKS.get(key, ())))
     latest = state.get("last_run")
     return rows, latest if timestamp(latest) else None
 
@@ -121,11 +129,14 @@ def refresh(readme_path, playlist_path, state_path=None):
             f"**Last completed check (Dhaka):** {format_date(latest)}."]
     if is_stale(latest):
         rows.extend(["", "**Warning:** No completed check in the last two hours, or no report is available."])
-    rows.extend(["", "Verified working means confirmed in the last available check; Unverified means enabled but not confirmed. Last link change comes from playlist history, not routine checks. Times are in Dhaka.",
+    rows.extend(["", "Verified working means confirmed in the last available check; Unverified means enabled but not confirmed. Watch links open external players and are not part of the M3U. Last link change comes from playlist history, not routine checks. Times are in Dhaka.",
                  "", "| # | Channel | Category | Status | Last link change | Last checked |",
                  "| ---: | --- | --- | --- | --- | --- |"])
-    for i, (name, category, status, changed, checked) in enumerate(data, 1):
-        rows.append(f"| {i} | {table_cell(name)} | {table_cell(category)} | {STATUSES[status]} | "
+    for i, (name, category, status, changed, checked, watch) in enumerate(data, 1):
+        channel = table_cell(name)
+        for label, url in watch:
+            channel += f" · [{label}]({url})"
+        rows.append(f"| {i} | {channel} | {table_cell(category)} | {STATUSES[status]} | "
                     f"{format_date(changed)} | {format_date(checked)} |")
     rows.extend(["", f"[Open the live status page]({PAGE_URL}) · [Latest health report]({REPORT_URL})", END])
     before, rem = readme_path.read_text(encoding="utf-8").split(START, 1)
@@ -139,8 +150,13 @@ def render_html(output_path, playlist_path, state_path):
     cards = "".join(f"<div><strong>{counts[k]}</strong><span>{label}</span></div>"
                     for k, label in STATUSES.items())
     body = []
-    for i, (name, category, status, changed, checked) in enumerate(data, 1):
-        body.append(f"<tr><td>{i}</td><th scope='row'>{escape(name)}</th><td>{escape(category)}</td>"
+    for i, (name, category, status, changed, checked, watch) in enumerate(data, 1):
+        channel = escape(name)
+        if watch:
+            channel += "<br>" + " · ".join(
+                f"<a href='{escape(url, quote=True)}'>{escape(label)}</a>" for label, url in watch
+            )
+        body.append(f"<tr><td>{i}</td><th scope='row'>{channel}</th><td>{escape(category)}</td>"
                     f"<td><span class='badge {status}'>{STATUSES[status]}</span></td>"
                     f"<td>{format_date(changed)}</td><td>{format_date(checked)}</td></tr>")
     latest_display = (f"<time id='last-run' datetime='{escape(latest)}'>{format_date(latest)}</time>"
@@ -173,7 +189,7 @@ thead {{background:#192944}} tbody tr:nth-child(even) {{background:#101a2c}}
 <p>Last completed check: {latest_display} (Dhaka time)</p>
 <p id="stale-warning" class="warning" role="status"{initially_hidden}>Checks are stale or no report is available. These results may no longer reflect playback.</p>
 <div class="cards" aria-label="Channel totals">{cards}</div>
-<p class="muted">Unverified means enabled in the playlist but not confirmed by the checker. Last link change and last checked are separate. Times are in Dhaka.</p>
+<p class="muted">Unverified means enabled in the playlist but not confirmed by the checker. Watch links open external players and are not part of the M3U. Last link change and last checked are separate. Times are in Dhaka.</p>
 <p><a href="IPTV-V008.m3u">Download playlist</a> · <a href="{REPORT_URL}">Health report</a></p>
 <div class="scroll" role="region" aria-label="Channel status table" tabindex="0"><table>
 <thead><tr><th scope="col">#</th><th scope="col">Channel</th><th scope="col">Category</th><th scope="col">Status</th><th scope="col">Last link change</th><th scope="col">Last checked</th></tr></thead>

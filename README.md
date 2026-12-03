@@ -13,7 +13,7 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Verified working: 43 | Unverified: 36 | Offline: 14 | No approved stream: 40**
+**Total: 133 | Verified working: 43 | Unverified: 36 | Offline: 13 | No approved stream: 41**
 
 **Last completed check (Dhaka):** 03 Dec 2026, 06:35 PM.
 
@@ -59,7 +59,7 @@ Verified working means confirmed in the last available check; Unverified means e
 | 36 | PBS Kids Mountain | Kids | Verified working | 15 Sep 2026, 05:06 PM | 03 Dec 2026, 06:35 PM |
 | 37 | T Sports | Sports | Offline | 15 Sep 2026, 05:06 PM | 03 Dec 2026, 06:35 PM |
 | 38 | Red Bull TV | Sports | Verified working | 15 Sep 2026, 05:06 PM | 03 Dec 2026, 06:35 PM |
-| 39 | NASA TV | Infotainment | Offline | 15 Sep 2026, 05:25 PM | 03 Dec 2026, 06:35 PM |
+| 39 | NASA TV | Infotainment | No approved stream | 15 Sep 2026, 05:25 PM | — |
 | 40 | Asian TV | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 03 Dec 2026, 06:35 PM |
 | 41 | CNN Bangla | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 03 Dec 2026, 06:35 PM |
 | 42 | JagoNews24 Tv | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 03 Dec 2026, 06:35 PM |

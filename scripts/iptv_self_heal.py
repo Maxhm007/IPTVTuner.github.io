@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import os
 import re
 import socket
 import subprocess
@@ -20,6 +21,7 @@ RECOVERY_SUCCESSES_REQUIRED = 2
 MAX_REPLACEMENT_CANDIDATES = 3
 UNCERTAIN_CHECKS_BEFORE_SEARCH = 3
 MAX_BACKGROUND_SEARCHES = 6
+MAX_REPAIRS_PER_RUN = 5
 REPLACEMENT_VERIFICATION_VERSION = 1
 
 SOURCES = [
@@ -431,7 +433,9 @@ def write_report(path, entries, state, stats):
              f"- Active: {active}", f"- Inactive: {len(entries)-active}",
              f"- Active but uncertain from GitHub runner: {uncertain}", f"- Checked this run: {stats['checked']}",
              f"- Inactivated: {stats['inactivated']}", f"- Reactivated: {stats['reactivated']}",
-             f"- Replaced: {stats['replaced']}", "", "## Inactive channels", ""]
+             f"- Replaced: {stats['replaced']}",
+             f"- Repairs applied: {stats['repairs_applied']}/{MAX_REPAIRS_PER_RUN}",
+             f"- Verified repairs deferred: {stats['repairs_deferred']}", "", "## Inactive channels", ""]
     dead = [e for e in entries if e["inactive"]]
     if not dead:
         lines.append("- None")
@@ -480,7 +484,16 @@ def heal(playlist, state_dir=None):
     background_indexes = {idx for _, idx in sorted(background)[:MAX_BACKGROUND_SEARCHES]}
 
     candidates = None
-    stats = {"checked": len(entries), "inactivated": 0, "reactivated": 0, "replaced": 0}
+    stats = {"checked": len(entries), "inactivated": 0, "reactivated": 0, "replaced": 0,
+             "repairs_applied": 0, "repairs_deferred": 0}
+
+    def take_repair_slot(entry):
+        if stats["repairs_applied"] >= MAX_REPAIRS_PER_RUN:
+            stats["repairs_deferred"] += 1
+            print(f"DEFERRED {entry['display']}: verified, repair limit reached")
+            return False
+        stats["repairs_applied"] += 1
+        return True
 
     for idx, entry in enumerate(entries):
         key, rec = state_for(state, entry)
@@ -530,7 +543,8 @@ def heal(playlist, state_dir=None):
                 else:
                     rec["pending_url"] = recovered_url; rec["recovery_successes"] = 1
                 rec["replacement_source"] = recovered_source
-                if rec["recovery_successes"] >= RECOVERY_SUCCESSES_REQUIRED:
+                if (rec["recovery_successes"] >= RECOVERY_SUCCESSES_REQUIRED
+                        and take_repair_slot(entry)):
                     original = replace_block(original, entry, entry["info"], recovered_url)
                     rec.update({"status":"active", "probe_status":"healthy", "probe_reason":"recovered",
                                 "recovery_successes":0, "pending_url":"", "last_working_url":recovered_url,
@@ -567,7 +581,7 @@ def heal(playlist, state_dir=None):
                     streak = rec["recovery_successes"] + 1 if rec["pending_url"] == url else 1
                     rec.update({"pending_url": url, "recovery_successes": streak,
                                 "replacement_source": source})
-                    if streak >= RECOVERY_SUCCESSES_REQUIRED:
+                    if streak >= RECOVERY_SUCCESSES_REQUIRED and take_repair_slot(entry):
                         original = replace_block(original, entry, entry["info"], url)
                         rec.update({"checked_url": url, "uncertain_checks": 0,
                                     "pending_url": "", "recovery_successes": 0,
@@ -593,7 +607,15 @@ def heal(playlist, state_dir=None):
     write_report(report_path, latest, state, stats)
     if original != playlist_path.read_text(encoding="utf-8"):
         playlist_path.write_text(original, encoding="utf-8")
-    print(f"run summary: checked={stats['checked']}, inactivated={stats['inactivated']}, reactivated={stats['reactivated']}, replaced={stats['replaced']}")
+    active = sum(1 for entry in latest if not entry["inactive"])
+    summary = (f"checked={stats['checked']}, active={active}, inactive={len(latest) - active}, "
+               f"inactivated={stats['inactivated']}, reactivated={stats['reactivated']}, "
+               f"replaced={stats['replaced']}, repairs_applied={stats['repairs_applied']}, "
+               f"repairs_deferred={stats['repairs_deferred']}")
+    print(f"run summary: {summary}")
+    if step_summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with Path(step_summary).open("a", encoding="utf-8") as summary_file:
+            summary_file.write(f"## IPTV channel health\n\n{summary}\n")
 
 
 if __name__ == "__main__":

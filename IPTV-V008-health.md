@@ -1,23 +1,21 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-02T16:37:29+00:00
+- Updated: 2026-12-03T08:59:24+00:00
 - Total channels: 133
-- Active: 76
-- Inactive: 57
-- Active but uncertain from GitHub runner: 35
+- Active: 79
+- Inactive: 54
+- Active but uncertain from GitHub runner: 37
 - Checked this run: 133
 - Inactivated: 0
-- Reactivated: 0
+- Reactivated: 3
 - Replaced: 0
 
 ## Inactive channels
 
 - ATN Islamic — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
-- Channel S — reason=manifest+segment, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
-- Rajdhani TV — reason=manifest+segment, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
 - T Sports — reason=http-404, policy=actionable
 - NASA TV — reason=segment-http-404, policy=actionable
@@ -25,7 +23,6 @@
 - Enter 10 Bangla — reason=http-404, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable
 - Zee Bangla Cinema — reason=http-404, policy=actionable
-- Star Gold 2 — reason=manifest+segment, policy=actionable
 - AXN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Cinemax HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Fox Life — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

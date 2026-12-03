@@ -10,7 +10,7 @@ from html import escape
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from iptv_self_heal import (approved_free_url, catalog_key, is_restricted, load_approved_free,
+from iptv_self_heal import (approved_free_url, catalog_key, credential_style, is_restricted, load_approved_free,
                             parse_playlist)
 
 
@@ -75,8 +75,8 @@ def format_date(value):
 
 def classify(entry, record, approved):
     if entry["inactive"]:
-        return ("unapproved" if is_restricted(entry) and not approved_free_url(entry, approved)
-                else "offline")
+        needs_approval = is_restricted(entry) or credential_style(entry["url"])
+        return "unapproved" if needs_approval and not approved_free_url(entry, approved) else "offline"
     if (record.get("status") == "active" and record.get("probe_status") == "healthy"
             and record.get("last_working_url") == entry["url"]):
         return "working"

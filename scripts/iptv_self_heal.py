@@ -23,6 +23,7 @@ UNCERTAIN_CHECKS_BEFORE_SEARCH = 3
 MAX_BACKGROUND_SEARCHES = 6
 MAX_REPAIRS_PER_RUN = 5
 REPLACEMENT_VERIFICATION_VERSION = 1
+PRIORITY_OUTAGES = ("channel i", "green tv", "mohona tv")
 
 SOURCES = [
     ("iptv-org/bd", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u", 10),
@@ -495,7 +496,19 @@ def heal(playlist, state_dir=None):
         stats["repairs_applied"] += 1
         return True
 
-    for idx, entry in enumerate(entries):
+    def repair_order(index):
+        entry = entries[index]
+        if entry["inactive"] and not is_restricted(entry):
+            name = entry["display"].casefold()
+            if name in PRIORITY_OUTAGES:
+                return (0, PRIORITY_OUTAGES.index(name), index)
+            return (1, 0, index)
+        if index in background_indexes:
+            return (2, 0, index)
+        return (3, 0, index)
+
+    for idx in sorted(range(len(entries)), key=repair_order):
+        entry = entries[idx]
         key, rec = state_for(state, entry)
         rec["last_checked"] = now_iso()
         premium = is_restricted(entry)

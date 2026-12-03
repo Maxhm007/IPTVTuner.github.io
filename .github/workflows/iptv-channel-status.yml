@@ -34,8 +34,13 @@ jobs:
           path: playlist
           fetch-depth: 0
           persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: iptv-state
+          path: health
+          persist-credentials: false
       - name: Refresh README channel table
-        run: python3 scripts/iptv_channel_status.py README.md playlist/IPTV-V008.m3u
+        run: python3 scripts/iptv_channel_status.py README.md playlist/IPTV-V008.m3u --health-state health/IPTV-V008-health.json
       - name: Commit changes
         run: |
           if git diff --quiet -- README.md; then

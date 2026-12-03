@@ -13,7 +13,7 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Active: 76 | Inactive: 57**
+**Total: 133 | Active: 79 | Inactive: 54**
 
 Active means enabled in the playlist. Last updated shows when the current stream URL was added or changed in the playlist, in Dhaka time.
 
@@ -25,7 +25,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 4 | Bangla Vision | Bangladesh | 🟢 Active | 15 Sep 2026, 05:04 PM |
 | 5 | Boishakhi TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 6 | Channel I | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:25 PM |
-| 7 | Channel S | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:25 PM |
+| 7 | Channel S | Bangladesh | 🟢 Active | 15 Sep 2026, 05:25 PM |
 | 8 | DBC News | Bangladesh | 🟢 Active | 26 Nov 2026, 09:41 PM |
 | 9 | Deshi TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 10 | Ekhon TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:25 PM |
@@ -37,7 +37,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 16 | Mohona TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:04 PM |
 | 17 | My TV | Bangladesh | 🟢 Active | 30 Nov 2026, 08:00 AM |
 | 18 | NTV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:04 PM |
-| 19 | Rajdhani TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:06 PM |
+| 19 | Rajdhani TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
 | 20 | RTV | Bangladesh | 🟢 Active | 29 Nov 2026, 12:08 AM |
 | 21 | Rupashi Bangla TV | Bangladesh | 🔴 Inactive | 15 Sep 2026, 05:25 PM |
 | 22 | Nexus TV | Bangladesh | 🟢 Active | 15 Sep 2026, 05:06 PM |
@@ -81,7 +81,7 @@ Active means enabled in the playlist. Last updated shows when the current stream
 | 60 | Sony Entertainment HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 61 | Sony Max HD | Hindi | 🟢 Active | 26 Nov 2026, 09:50 PM |
 | 62 | Star Gold HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
-| 63 | Star Gold 2 | Hindi | 🔴 Inactive | 15 Sep 2026, 05:49 PM |
+| 63 | Star Gold 2 | Hindi | 🟢 Active | 15 Sep 2026, 05:49 PM |
 | 64 | Star Gold Select HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 65 | Star Plus HD | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |
 | 66 | UTV Action | Hindi | 🟢 Active | 15 Sep 2026, 05:40 PM |

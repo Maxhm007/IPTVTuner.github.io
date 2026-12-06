@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-05T20:54:06+00:00
+- Updated: 2026-12-06T00:16:24+00:00
 - Total channels: 133
 - Active: 76
 - Inactive: 57
-- Active but uncertain from GitHub runner: 36
+- Active but uncertain from GitHub runner: 35
 - Checked this run: 133
-- Inactivated: 3
+- Inactivated: 0
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -16,11 +16,11 @@
 
 - ATN Islamic — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
-- Gazi TV — reason=http-404, policy=actionable
+- Gazi TV — reason=segment-timeout, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
-- Nexus TV — reason=http-404, policy=actionable
+- Nexus TV — reason=manifest+segment, policy=actionable
 - T Sports — reason=http-404, policy=actionable
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Akash Aath — reason=http-404, policy=actionable

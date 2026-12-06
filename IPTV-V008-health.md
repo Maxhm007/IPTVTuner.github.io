@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-06T18:19:49+00:00
+- Updated: 2026-12-06T23:06:41+00:00
 - Total channels: 133
 - Active: 77
 - Inactive: 56
-- Active but uncertain from GitHub runner: 34
+- Active but uncertain from GitHub runner: 35
 - Checked this run: 133
-- Inactivated: 2
+- Inactivated: 0
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -16,7 +16,7 @@
 
 - ATN Islamic — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
-- Gazi TV — reason=http-404, policy=actionable
+- Gazi TV — reason=manifest+segment, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
@@ -24,7 +24,7 @@
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
-- Jalsha Movies — reason=http-404, policy=actionable
+- Jalsha Movies — reason=manifest+segment, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable
 - Zee Bangla Cinema — reason=http-404, policy=actionable
 - AXN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

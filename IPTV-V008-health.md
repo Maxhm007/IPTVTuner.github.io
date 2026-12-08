@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-08T07:39:20+00:00
-- Total channels: 133
-- Active: 80
-- Inactive: 53
-- Active but uncertain from GitHub runner: 36
-- Checked this run: 133
-- Inactivated: 0
+- Updated: 2026-12-08T16:01:32+00:00
+- Total channels: 139
+- Active: 73
+- Inactive: 66
+- Active but uncertain from GitHub runner: 37
+- Checked this run: 139
+- Inactivated: 7
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -14,11 +14,23 @@
 
 ## Inactive channels
 
+- ATN Bangla — reason=http-404, policy=actionable
 - ATN Islamic — reason=http-404, policy=actionable
+- Bangla Vision — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
 - Green TV — reason=http-404, policy=actionable
+- Maasranga TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
+- NTV — reason=http-404, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
+- Nexus TV — reason=http-404, policy=actionable
+- Duronto TV — reason=http-404, policy=actionable
+- Deepto TV — reason=segment-http-404, policy=actionable
+- Channel 24 — reason=http-403, policy=actionable
+- Somoy TV — reason=ConnectionRefusedError, policy=actionable
+- Independent TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
+- Ekattor TV — reason=dns-failure, policy=actionable
+- ATN News — reason=http-403, policy=actionable
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
@@ -48,6 +60,7 @@
 - Disney XD HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Nicktoons — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - NICK Jr — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
+- CNN HD — reason=http-404, policy=actionable
 - News 24 — reason=http-404, policy=actionable
 - Times Now — reason=http-403, policy=actionable
 - ESPN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

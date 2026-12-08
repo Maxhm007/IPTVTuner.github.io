@@ -1,15 +1,15 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-07T22:07:44+00:00
+- Updated: 2026-12-08T04:41:05+00:00
 - Total channels: 133
-- Active: 79
-- Inactive: 54
+- Active: 80
+- Inactive: 53
 - Active but uncertain from GitHub runner: 35
 - Checked this run: 133
 - Inactivated: 0
-- Reactivated: 0
-- Replaced: 0
-- Repairs applied: 0/5
+- Reactivated: 1
+- Replaced: 1
+- Repairs applied: 1/5
 - Verified repairs deferred: 0
 
 ## Inactive channels
@@ -19,7 +19,6 @@
 - Green TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
-- T Sports — reason=http-404, policy=actionable
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable

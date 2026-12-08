@@ -76,6 +76,24 @@ https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
 
 #EXTINF:-1 tvg-id="VoktaTV.bd@SD" group-title="Bangladesh",Vokta TV
 https://vokta.raytahost.com/live/voktatv/index.m3u8
+#SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="DeeptoTV.bd@SD" group-title="Bangladesh",Deepto TV
+#SELFHEAL-URL https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8
+
+#SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="Channel24.bd@SD" group-title="Bangladesh",Channel 24
+#SELFHEAL-URL https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8
+
+#SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="SomoyTV.bd@SD" group-title="Bangladesh",Somoy TV
+#SELFHEAL-URL https://live.thebosstv.com:30443/dwlive/Somoy-TV/chunks.m3u8
+
+#SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="IndependentTV.bd@SD" group-title="Bangladesh",Independent TV
+#SELFHEAL-URL https://drk6xq0vhn.gpcdn.net/live/independent_tv_abr/live/independent_tv_720/chunks.m3u8
+
+#SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="EkattorTV.bd@SD" group-title="Bangladesh",Ekattor TV
+#SELFHEAL-URL https://tvs1.aynaott.com/ekattorbdtv/index.m3u8
+
+#SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="ATNNews.bd@SD" group-title="Bangladesh",ATN News
+#SELFHEAL-URL https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
+
 
 ########## HINDI / INDIA ##########
 

@@ -13,84 +13,84 @@ Live playlist:
 <!-- CHANNEL-STATUS:START -->
 ## Channel Status
 
-**Total: 133 | Verified working: 44 | Unverified: 35 | Offline: 13 | No approved stream: 41**
+**Total: 133 | Verified working: 44 | Unverified: 36 | Offline: 12 | No approved stream: 41**
 
-**Last completed check (Dhaka):** 08 Dec 2026, 04:07 AM.
+**Last completed check (Dhaka):** 08 Dec 2026, 01:39 PM.
 
 Verified working means confirmed in the last available check; Unverified means enabled but not confirmed. Watch links open external players and are not part of the M3U. Last link change comes from playlist history, not routine checks. Times are in Dhaka.
 
 | # | Channel | Category | Status | Last link change | Last checked |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | Ananda TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 2 | ATN Bangla | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 3 | ATN Islamic | Bangladesh | Offline | 15 Sep 2026, 05:28 PM | 08 Dec 2026, 04:07 AM |
-| 4 | Bangla Vision | Bangladesh | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 5 | Boishakhi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 6 | Channel I · [Watch on YouTube](https://www.youtube.com/channel/UCA9CI-VL_LzlIROr2_n4iqA/live) · [Broadcaster’s live page](https://channeli.us/live/) | Bangladesh | Offline | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 04:07 AM |
-| 7 | Channel S | Bangladesh | Verified working | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 04:07 AM |
-| 8 | DBC News | Bangladesh | Verified working | 26 Nov 2026, 09:41 PM | 08 Dec 2026, 04:07 AM |
-| 9 | Deshi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 10 | Ekhon TV | Bangladesh | Unverified | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 04:07 AM |
-| 11 | Ekushey TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 12 | Gazi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 13 | Green TV | Bangladesh | Offline | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 14 | Jamuna TV | Bangladesh | Verified working | 27 Nov 2026, 12:40 AM | 08 Dec 2026, 04:07 AM |
-| 15 | Maasranga TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 16 | Mohona TV | Bangladesh | Offline | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 17 | My TV | Bangladesh | Verified working | 30 Nov 2026, 08:00 AM | 08 Dec 2026, 04:07 AM |
-| 18 | NTV | Bangladesh | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 19 | Rajdhani TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 20 | RTV | Bangladesh | Verified working | 29 Nov 2026, 12:08 AM | 08 Dec 2026, 04:07 AM |
-| 21 | Rupashi Bangla TV | Bangladesh | Offline | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 04:07 AM |
-| 22 | Nexus TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 23 | Duronto TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 24 | Vokta TV | Bangladesh | Unverified | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 04:07 AM |
-| 25 | Aaj Tak HD | Hindi | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 26 | ABP News | Hindi | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 27 | 9XM | Hindi | Verified working | 27 Nov 2026, 02:19 PM | 08 Dec 2026, 04:07 AM |
-| 28 | 9X Jalwa | Hindi | Verified working | 27 Nov 2026, 02:19 PM | 08 Dec 2026, 04:07 AM |
-| 29 | Aastha | Hindi | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 30 | Al Jazeera English | News | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 31 | India Today | News | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 32 | CGTN News | News | Unverified | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 33 | CNA HD | News | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 04:07 AM |
-| 34 | NHK World Japan | News | Verified working | 15 Sep 2026, 05:10 PM | 08 Dec 2026, 04:07 AM |
-| 35 | PBS Kids Pacific | Kids | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 36 | PBS Kids Mountain | Kids | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 37 | T Sports | Sports | Offline | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
-| 38 | Red Bull TV | Sports | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 04:07 AM |
+| 1 | Ananda TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 2 | ATN Bangla | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 3 | ATN Islamic | Bangladesh | Offline | 15 Sep 2026, 05:28 PM | 08 Dec 2026, 01:38 PM |
+| 4 | Bangla Vision | Bangladesh | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:39 PM |
+| 5 | Boishakhi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 6 | Channel I · [Watch on YouTube](https://www.youtube.com/channel/UCA9CI-VL_LzlIROr2_n4iqA/live) · [Broadcaster’s live page](https://channeli.us/live/) | Bangladesh | Offline | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 01:38 PM |
+| 7 | Channel S | Bangladesh | Verified working | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 01:39 PM |
+| 8 | DBC News | Bangladesh | Verified working | 26 Nov 2026, 09:41 PM | 08 Dec 2026, 01:39 PM |
+| 9 | Deshi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 10 | Ekhon TV | Bangladesh | Unverified | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 01:39 PM |
+| 11 | Ekushey TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 12 | Gazi TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 13 | Green TV | Bangladesh | Offline | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:38 PM |
+| 14 | Jamuna TV | Bangladesh | Verified working | 27 Nov 2026, 12:40 AM | 08 Dec 2026, 01:39 PM |
+| 15 | Maasranga TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 16 | Mohona TV | Bangladesh | Offline | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:38 PM |
+| 17 | My TV | Bangladesh | Verified working | 30 Nov 2026, 08:00 AM | 08 Dec 2026, 01:39 PM |
+| 18 | NTV | Bangladesh | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:39 PM |
+| 19 | Rajdhani TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 20 | RTV | Bangladesh | Verified working | 29 Nov 2026, 12:08 AM | 08 Dec 2026, 01:39 PM |
+| 21 | Rupashi Bangla TV | Bangladesh | Offline | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 01:38 PM |
+| 22 | Nexus TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 23 | Duronto TV | Bangladesh | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 24 | Vokta TV | Bangladesh | Unverified | 15 Sep 2026, 05:25 PM | 08 Dec 2026, 01:39 PM |
+| 25 | Aaj Tak HD | Hindi | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:39 PM |
+| 26 | ABP News | Hindi | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 27 | 9XM | Hindi | Verified working | 27 Nov 2026, 02:19 PM | 08 Dec 2026, 01:39 PM |
+| 28 | 9X Jalwa | Hindi | Verified working | 27 Nov 2026, 02:19 PM | 08 Dec 2026, 01:39 PM |
+| 29 | Aastha | Hindi | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 30 | Al Jazeera English | News | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 31 | India Today | News | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:39 PM |
+| 32 | CGTN News | News | Unverified | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:39 PM |
+| 33 | CNA HD | News | Verified working | 15 Sep 2026, 05:04 PM | 08 Dec 2026, 01:39 PM |
+| 34 | NHK World Japan | News | Verified working | 15 Sep 2026, 05:10 PM | 08 Dec 2026, 01:39 PM |
+| 35 | PBS Kids Pacific | Kids | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 36 | PBS Kids Mountain | Kids | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
+| 37 | T Sports | Sports | Unverified | 08 Dec 2026, 10:41 AM | 08 Dec 2026, 01:39 PM |
+| 38 | Red Bull TV | Sports | Verified working | 15 Sep 2026, 05:06 PM | 08 Dec 2026, 01:39 PM |
 | 39 | NASA TV | Infotainment | No approved stream | 15 Sep 2026, 05:25 PM | — |
-| 40 | Asian TV | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 41 | CNN Bangla | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 42 | JagoNews24 Tv | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 43 | Akash Aath | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 44 | Colors Bangla HD | Indian Bangla | Unverified | 06 Oct 2026, 07:51 AM | 08 Dec 2026, 04:07 AM |
-| 45 | Colors Bangla Cinema | Indian Bangla | Unverified | 01 Oct 2026, 08:30 AM | 08 Dec 2026, 04:07 AM |
-| 46 | Enter 10 Bangla | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 47 | Jalsha Movies | Indian Bangla | Verified working | 26 Nov 2026, 08:03 PM | 08 Dec 2026, 04:07 AM |
-| 48 | Ruposhi Bangla | Indian Bangla | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 49 | Star Jalsha HD | Indian Bangla | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
-| 50 | Sangeet Bangla | Indian Bangla | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
-| 51 | Sun Bangla | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 52 | Zee Bangla HD | Indian Bangla | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
-| 53 | Zee Bangla Cinema | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 54 | & Xplor 4K | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 55 | B4U Kadak | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 56 | Colors Cineplex HD | Hindi | Verified working | 26 Nov 2026, 09:48 PM | 08 Dec 2026, 04:07 AM |
-| 57 | Color HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 58 | MTV India | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 59 | Mastiii | Hindi | Verified working | 28 Nov 2026, 12:18 AM | 08 Dec 2026, 04:07 AM |
-| 60 | Sony Entertainment HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 61 | Sony Max HD | Hindi | Verified working | 26 Nov 2026, 09:50 PM | 08 Dec 2026, 04:07 AM |
-| 62 | Star Gold HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 63 | Star Gold 2 | Hindi | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
-| 64 | Star Gold Select HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 65 | Star Plus HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 66 | UTV Action | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 67 | Zee Action | Hindi | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
-| 68 | Zee Cinema HD | Hindi | Unverified | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
-| 69 | Zee TV HD | Hindi | Unverified | 05 Oct 2026, 05:52 PM | 08 Dec 2026, 04:07 AM |
-| 70 | Zoom | Hindi | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 04:07 AM |
+| 40 | Asian TV | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 41 | CNN Bangla | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 42 | JagoNews24 Tv | Bangladesh | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 43 | Akash Aath | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 44 | Colors Bangla HD | Indian Bangla | Unverified | 06 Oct 2026, 07:51 AM | 08 Dec 2026, 01:39 PM |
+| 45 | Colors Bangla Cinema | Indian Bangla | Unverified | 01 Oct 2026, 08:30 AM | 08 Dec 2026, 01:39 PM |
+| 46 | Enter 10 Bangla | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 47 | Jalsha Movies | Indian Bangla | Verified working | 26 Nov 2026, 08:03 PM | 08 Dec 2026, 01:39 PM |
+| 48 | Ruposhi Bangla | Indian Bangla | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 49 | Star Jalsha HD | Indian Bangla | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
+| 50 | Sangeet Bangla | Indian Bangla | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
+| 51 | Sun Bangla | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 52 | Zee Bangla HD | Indian Bangla | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
+| 53 | Zee Bangla Cinema | Indian Bangla | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 54 | & Xplor 4K | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 55 | B4U Kadak | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 56 | Colors Cineplex HD | Hindi | Verified working | 26 Nov 2026, 09:48 PM | 08 Dec 2026, 01:39 PM |
+| 57 | Color HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 58 | MTV India | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 59 | Mastiii | Hindi | Verified working | 28 Nov 2026, 12:18 AM | 08 Dec 2026, 01:39 PM |
+| 60 | Sony Entertainment HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 61 | Sony Max HD | Hindi | Verified working | 26 Nov 2026, 09:50 PM | 08 Dec 2026, 01:39 PM |
+| 62 | Star Gold HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 63 | Star Gold 2 | Hindi | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
+| 64 | Star Gold Select HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 65 | Star Plus HD | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 66 | UTV Action | Hindi | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 67 | Zee Action | Hindi | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
+| 68 | Zee Cinema HD | Hindi | Unverified | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
+| 69 | Zee TV HD | Hindi | Unverified | 05 Oct 2026, 05:52 PM | 08 Dec 2026, 01:39 PM |
+| 70 | Zoom | Hindi | Verified working | 15 Sep 2026, 05:49 PM | 08 Dec 2026, 01:39 PM |
 | 71 | AXN | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 72 | Cinemax HD | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 73 | Fox Life | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
@@ -98,9 +98,9 @@ Verified working means confirmed in the last available check; Unverified means e
 | 75 | HBO+ Plus | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 76 | HBO Signature | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 77 | HBO Hits | English | No approved stream | 15 Sep 2026, 05:49 PM | — |
-| 78 | MTV English | English | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 79 | MTV YO! HD | Music | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 80 | Movies Now | English | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
+| 78 | MTV English | English | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 79 | MTV YO! HD | Music | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 80 | Movies Now | English | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
 | 81 | Star World | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 82 | Star Movies | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 83 | Sony Pix HD | English | No approved stream | 15 Sep 2026, 05:40 PM | — |
@@ -110,34 +110,34 @@ Verified working means confirmed in the last available check; Unverified means e
 | 87 | Discovery | Infotainment | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 88 | Discovery Asia | Infotainment | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 89 | Discovery SCI | Infotainment | No approved stream | 15 Sep 2026, 05:40 PM | — |
-| 90 | MY119:FOOD NTWK HD | Infotainment | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 91 | History Tv HD | Infotainment | Unverified | 29 Nov 2026, 02:55 AM | 08 Dec 2026, 04:07 AM |
+| 90 | MY119:FOOD NTWK HD | Infotainment | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 91 | History Tv HD | Infotainment | Unverified | 29 Nov 2026, 02:55 AM | 08 Dec 2026, 01:39 PM |
 | 92 | National Geographic | Infotainment | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 93 | Nat Geo Wild (Hindi) | Infotainment | No approved stream | 15 Sep 2026, 05:40 PM | — |
-| 94 | NatGeo People | Infotainment | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 95 | RT Documentary | Infotainment | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 96 | Travel XP | Infotainment | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 97 | MY128:ANIMAX | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
+| 94 | NatGeo People | Infotainment | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 95 | RT Documentary | Infotainment | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 96 | Travel XP | Infotainment | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 97 | MY128:ANIMAX | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
 | 98 | Cartoon Network | Kids | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 99 | Disney Jr | Kids | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 100 | Disney XD HD | Kids | No approved stream | 15 Sep 2026, 05:40 PM | — |
-| 101 | Nick HD | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
+| 101 | Nick HD | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
 | 102 | Nicktoons | Kids | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 103 | NICK Jr | Kids | No approved stream | 15 Sep 2026, 05:40 PM | — |
-| 104 | Sony Yay Bangla | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 105 | Sony Yay Hindi | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 106 | Al Jazeera HD | English | Verified working | 27 Nov 2026, 10:47 AM | 08 Dec 2026, 04:07 AM |
-| 107 | Bloomberg Asia | News | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 108 | BBC World News | English | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 109 | CNN HD | English | Verified working | 27 Nov 2026, 10:47 AM | 08 Dec 2026, 04:07 AM |
-| 110 | Cheddar | News | Verified working | 26 Nov 2026, 12:11 AM | 08 Dec 2026, 04:07 AM |
-| 111 | India TV | News | Verified working | 26 Nov 2026, 12:30 AM | 08 Dec 2026, 04:07 AM |
-| 112 | NDTV 24x7 | News | Verified working | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 113 | News 24 | News | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 114 | Times Now | News | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
-| 115 | Brit Asia TV | Music | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
+| 104 | Sony Yay Bangla | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 105 | Sony Yay Hindi | Kids | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 106 | Al Jazeera HD | English | Verified working | 27 Nov 2026, 10:47 AM | 08 Dec 2026, 01:39 PM |
+| 107 | Bloomberg Asia | News | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 108 | BBC World News | English | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 109 | CNN HD | English | Verified working | 27 Nov 2026, 10:47 AM | 08 Dec 2026, 01:39 PM |
+| 110 | Cheddar | News | Verified working | 26 Nov 2026, 12:11 AM | 08 Dec 2026, 01:39 PM |
+| 111 | India TV | News | Verified working | 26 Nov 2026, 12:30 AM | 08 Dec 2026, 01:39 PM |
+| 112 | NDTV 24x7 | News | Verified working | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 113 | News 24 | News | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 114 | Times Now | News | Offline | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
+| 115 | Brit Asia TV | Music | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
 | 116 | ESPN | Sports | No approved stream | 15 Sep 2026, 05:40 PM | — |
-| 117 | PTV Sports | Sports | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 04:07 AM |
+| 117 | PTV Sports | Sports | Unverified | 15 Sep 2026, 05:40 PM | 08 Dec 2026, 01:39 PM |
 | 118 | Sony Six | Sports | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 119 | Sony Ten 1 4K | Sports | No approved stream | 15 Sep 2026, 05:40 PM | — |
 | 120 | Sony Ten 2 4K | Sports | No approved stream | 15 Sep 2026, 05:40 PM | — |

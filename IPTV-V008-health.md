@@ -1,15 +1,15 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-09T04:22:38+00:00
+- Updated: 2026-12-09T14:24:36+00:00
 - Total channels: 139
-- Active: 74
-- Inactive: 65
-- Active but uncertain from GitHub runner: 38
+- Active: 73
+- Inactive: 66
+- Active but uncertain from GitHub runner: 36
 - Checked this run: 139
-- Inactivated: 0
-- Reactivated: 1
-- Replaced: 1
-- Repairs applied: 1/5
+- Inactivated: 1
+- Reactivated: 0
+- Replaced: 0
+- Repairs applied: 0/5
 - Verified repairs deferred: 0
 
 ## Inactive channels
@@ -17,11 +17,11 @@
 - ATN Bangla — reason=http-404, policy=actionable
 - ATN Islamic — reason=http-404, policy=actionable
 - Bangla Vision — reason=http-404, policy=actionable
-- Channel I — reason=SSLEOFError, policy=actionable
+- Channel I — reason=http-404, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Maasranga TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
-- NTV — reason=RemoteDisconnected, policy=actionable
+- NTV — reason=http-404, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
@@ -32,6 +32,7 @@
 - Ekattor TV — reason=dns-failure, policy=actionable
 - ATN News — reason=http-403, policy=actionable
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
+- Asian TV — reason=http-404, policy=actionable
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable

@@ -1,15 +1,15 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-09T01:52:11+00:00
+- Updated: 2026-12-09T04:22:38+00:00
 - Total channels: 139
-- Active: 73
-- Inactive: 66
+- Active: 74
+- Inactive: 65
 - Active but uncertain from GitHub runner: 38
 - Checked this run: 139
 - Inactivated: 0
-- Reactivated: 0
-- Replaced: 0
-- Repairs applied: 0/5
+- Reactivated: 1
+- Replaced: 1
+- Repairs applied: 1/5
 - Verified repairs deferred: 0
 
 ## Inactive channels
@@ -17,11 +17,11 @@
 - ATN Bangla — reason=http-404, policy=actionable
 - ATN Islamic — reason=http-404, policy=actionable
 - Bangla Vision — reason=http-404, policy=actionable
-- Channel I — reason=http-404, policy=actionable
+- Channel I — reason=SSLEOFError, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Maasranga TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
-- NTV — reason=http-404, policy=actionable
+- NTV — reason=RemoteDisconnected, policy=actionable
 - Rupashi Bangla TV — reason=timeout, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
@@ -60,7 +60,6 @@
 - Disney XD HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Nicktoons — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - NICK Jr — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
-- CNN HD — reason=http-404, policy=actionable
 - News 24 — reason=http-404, policy=actionable
 - Times Now — reason=http-403, policy=actionable
 - ESPN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

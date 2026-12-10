@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-09T18:04:17+00:00
+- Updated: 2026-12-10T05:12:39+00:00
 - Total channels: 139
-- Active: 73
-- Inactive: 66
-- Active but uncertain from GitHub runner: 38
+- Active: 72
+- Inactive: 67
+- Active but uncertain from GitHub runner: 37
 - Checked this run: 139
-- Inactivated: 0
+- Inactivated: 1
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -32,11 +32,12 @@
 - Ekattor TV — reason=dns-failure, policy=actionable
 - ATN News — reason=http-403, policy=actionable
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
-- Asian TV — reason=timeout, policy=actionable
+- Asian TV — reason=http-404, policy=actionable
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable
 - Zee Bangla Cinema — reason=http-404, policy=actionable
+- Mastiii — reason=http-404, policy=actionable
 - AXN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Cinemax HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Fox Life — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

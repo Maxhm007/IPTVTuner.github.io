@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-10T05:12:39+00:00
+- Updated: 2026-12-10T07:30:09+00:00
 - Total channels: 139
 - Active: 72
 - Inactive: 67
-- Active but uncertain from GitHub runner: 37
+- Active but uncertain from GitHub runner: 36
 - Checked this run: 139
-- Inactivated: 1
+- Inactivated: 0
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -37,7 +37,7 @@
 - Enter 10 Bangla — reason=http-404, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable
 - Zee Bangla Cinema — reason=http-404, policy=actionable
-- Mastiii — reason=http-404, policy=actionable
+- Mastiii — reason=manifest+segment, policy=actionable
 - AXN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Cinemax HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Fox Life — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

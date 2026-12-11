@@ -1,10 +1,10 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-11T00:31:59+00:00
+- Updated: 2026-12-11T10:55:10+00:00
 - Total channels: 139
 - Active: 72
 - Inactive: 67
-- Active but uncertain from GitHub runner: 39
+- Active but uncertain from GitHub runner: 37
 - Checked this run: 139
 - Inactivated: 0
 - Reactivated: 0
@@ -25,7 +25,7 @@
 - Rupashi Bangla TV — reason=timeout, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
-- Deepto TV — reason=http-404, policy=actionable
+- Deepto TV — reason=segment-http-404, policy=actionable
 - Channel 24 — reason=http-403, policy=actionable
 - Somoy TV — reason=ConnectionRefusedError, policy=actionable
 - Independent TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

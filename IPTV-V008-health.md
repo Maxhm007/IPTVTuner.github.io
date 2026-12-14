@@ -1,6 +1,6 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-14T12:50:40+00:00
+- Updated: 2026-12-14T16:26:40+00:00
 - Total channels: 139
 - Active: 72
 - Inactive: 67
@@ -32,7 +32,7 @@
 - Ekattor TV — reason=dns-failure, policy=actionable
 - ATN News — reason=http-403, policy=actionable
 - NASA TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
-- Asian TV — reason=http-404, policy=actionable
+- Asian TV — reason=not-hls, policy=actionable
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
 - Jalsha Movies — reason=http-404, policy=actionable

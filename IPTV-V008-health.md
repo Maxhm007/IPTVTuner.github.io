@@ -1,15 +1,15 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-18T10:07:56+00:00
+- Updated: 2026-12-18T10:41:22+00:00
 - Total channels: 139
-- Active: 71
-- Inactive: 68
-- Active but uncertain from GitHub runner: 34
+- Active: 72
+- Inactive: 67
+- Active but uncertain from GitHub runner: 37
 - Checked this run: 139
 - Inactivated: 0
-- Reactivated: 0
+- Reactivated: 1
 - Replaced: 0
-- Repairs applied: 0/5
+- Repairs applied: 1/5
 - Verified repairs deferred: 0
 
 ## Inactive channels
@@ -45,7 +45,6 @@
 - HBO+ Plus — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - HBO Signature — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - HBO Hits — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
-- Movies Now — reason=manifest+segment, policy=actionable
 - Star World — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Star Movies — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Sony Pix HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

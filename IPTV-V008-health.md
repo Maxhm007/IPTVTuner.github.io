@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-18T20:49:50+00:00
+- Updated: 2026-12-18T23:50:45+00:00
 - Total channels: 139
-- Active: 72
-- Inactive: 67
+- Active: 71
+- Inactive: 68
 - Active but uncertain from GitHub runner: 37
 - Checked this run: 139
-- Inactivated: 0
+- Inactivated: 1
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -62,6 +62,7 @@
 - Disney XD HD — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - Nicktoons — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
 - NICK Jr — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
+- Cheddar — reason=http-404, policy=actionable
 - News 24 — reason=http-404, policy=actionable
 - Times Now — reason=http-403, policy=actionable
 - ESPN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

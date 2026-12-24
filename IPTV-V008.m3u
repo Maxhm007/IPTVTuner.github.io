@@ -335,7 +335,7 @@ http://wanicelife.com:8880/SFL143456/73U700Y1/71100
 #SELFHEAL-URL http://tv.univisionlive.net:25461/live/rifat89/22216989/1018.m3u8
 
 #EXTINF:-1 tvg-id="nickelodeon.us" tvg-name="Nick HD" tvg-logo="http://hotflix.stream/uploads/tv_image/sm/nick-hd-plus.png" group-title="Kids",Nick HD
-https://feed.play.mv/live/10005200/s5f1zEMJC1/master.m3u8
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 
 #SELFHEAL-INACTIVE #EXTINF:-1 tvg-id="nicktoons.us" tvg-name="Nicktoons" tvg-logo="https://cdn.dribbble.com/users/339904/screenshots/2126554/nickjr-logo.png" group-title="Kids",Nicktoons
 #SELFHEAL-URL http://tv.univisionlive.net:25461/live/rifat89/22216989/383.m3u8

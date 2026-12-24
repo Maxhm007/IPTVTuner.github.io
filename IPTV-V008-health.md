@@ -1,21 +1,21 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-23T21:41:56+00:00
+- Updated: 2026-12-24T01:54:55+00:00
 - Total channels: 139
 - Active: 71
 - Inactive: 68
-- Active but uncertain from GitHub runner: 34
+- Active but uncertain from GitHub runner: 35
 - Checked this run: 139
 - Inactivated: 0
 - Reactivated: 0
-- Replaced: 0
-- Repairs applied: 0/5
+- Replaced: 1
+- Repairs applied: 1/5
 - Verified repairs deferred: 0
 
 ## Inactive channels
 
 - ATN Bangla — reason=http-404, policy=actionable
-- ATN Islamic — reason=http-500, policy=actionable
+- ATN Islamic — reason=http-404, policy=actionable
 - Bangla Vision — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
 - Green TV — reason=http-404, policy=actionable

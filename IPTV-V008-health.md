@@ -1,10 +1,10 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-28T06:11:08+00:00
+- Updated: 2026-12-28T08:36:38+00:00
 - Total channels: 139
 - Active: 71
 - Inactive: 68
-- Active but uncertain from GitHub runner: 35
+- Active but uncertain from GitHub runner: 36
 - Checked this run: 139
 - Inactivated: 0
 - Reactivated: 0

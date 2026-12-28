@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-28T16:58:15+00:00
+- Updated: 2026-12-28T19:26:02+00:00
 - Total channels: 139
-- Active: 71
-- Inactive: 68
-- Active but uncertain from GitHub runner: 35
+- Active: 68
+- Inactive: 71
+- Active but uncertain from GitHub runner: 39
 - Checked this run: 139
-- Inactivated: 0
+- Inactivated: 3
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -14,15 +14,18 @@
 
 ## Inactive channels
 
+- Ananda TV — reason=http-404, policy=actionable
 - ATN Bangla — reason=http-404, policy=actionable
 - ATN Islamic — reason=http-404, policy=actionable
 - Bangla Vision — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
+- Channel S — reason=http-404, policy=actionable
+- Gazi TV — reason=http-404, policy=actionable
 - Green TV — reason=http-404, policy=actionable
 - Maasranga TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - NTV — reason=http-404, policy=actionable
-- Rupashi Bangla TV — reason=timeout, policy=actionable
+- Rupashi Bangla TV — reason=http-403, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
 - Deepto TV — reason=http-404, policy=actionable

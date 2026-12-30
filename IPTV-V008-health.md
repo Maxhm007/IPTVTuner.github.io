@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2026-12-30T10:37:48+00:00
+- Updated: 2026-12-30T17:56:45+00:00
 - Total channels: 139
-- Active: 69
-- Inactive: 70
-- Active but uncertain from GitHub runner: 34
+- Active: 68
+- Inactive: 71
+- Active but uncertain from GitHub runner: 35
 - Checked this run: 139
-- Inactivated: 0
+- Inactivated: 1
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -18,6 +18,7 @@
 - ATN Bangla — reason=http-404, policy=actionable
 - ATN Islamic — reason=http-404, policy=actionable
 - Bangla Vision — reason=http-404, policy=actionable
+- Boishakhi TV — reason=http-404, policy=actionable
 - Channel I — reason=http-404, policy=actionable
 - Channel S — reason=http-404, policy=actionable
 - Gazi TV — reason=http-404, policy=actionable
@@ -27,7 +28,7 @@
 - NTV — reason=http-404, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
-- Deepto TV — reason=segment-http-404, policy=actionable
+- Deepto TV — reason=http-404, policy=actionable
 - Channel 24 — reason=http-403, policy=actionable
 - Somoy TV — reason=ConnectionRefusedError, policy=actionable
 - Independent TV — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free

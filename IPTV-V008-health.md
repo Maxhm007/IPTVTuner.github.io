@@ -1,12 +1,12 @@
 # IPTV V008 Health
 
-- Updated: 2027-01-01T22:30:36+00:00
+- Updated: 2027-01-02T01:58:27+00:00
 - Total channels: 139
-- Active: 69
-- Inactive: 70
-- Active but uncertain from GitHub runner: 36
+- Active: 68
+- Inactive: 71
+- Active but uncertain from GitHub runner: 38
 - Checked this run: 139
-- Inactivated: 0
+- Inactivated: 1
 - Reactivated: 0
 - Replaced: 0
 - Repairs applied: 0/5
@@ -25,6 +25,7 @@
 - Maasranga TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - NTV — reason=http-404, policy=actionable
+- Rajdhani TV — reason=http-404, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
 - Deepto TV — reason=http-404, policy=actionable

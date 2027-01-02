@@ -1,10 +1,10 @@
 # IPTV V008 Health
 
-- Updated: 2027-01-02T02:56:37+00:00
+- Updated: 2027-01-02T08:52:22+00:00
 - Total channels: 139
 - Active: 68
 - Inactive: 71
-- Active but uncertain from GitHub runner: 39
+- Active but uncertain from GitHub runner: 36
 - Checked this run: 139
 - Inactivated: 0
 - Reactivated: 0
@@ -25,7 +25,7 @@
 - Maasranga TV — reason=http-404, policy=actionable
 - Mohona TV — reason=http-404, policy=actionable
 - NTV — reason=http-404, policy=actionable
-- Rajdhani TV — reason=http-404, policy=actionable
+- Rajdhani TV — reason=manifest+segment, policy=actionable
 - Nexus TV — reason=http-404, policy=actionable
 - Duronto TV — reason=http-404, policy=actionable
 - Deepto TV — reason=http-404, policy=actionable
@@ -38,7 +38,7 @@
 - Asian TV — reason=not-hls, policy=actionable
 - Akash Aath — reason=http-404, policy=actionable
 - Enter 10 Bangla — reason=http-404, policy=actionable
-- Jalsha Movies — reason=http-404, policy=actionable
+- Jalsha Movies — reason=timeout, policy=actionable
 - Sun Bangla — reason=http-404, policy=actionable
 - Zee Bangla Cinema — reason=http-404, policy=actionable
 - AXN — reason=premium-awaiting-approved-free, policy=premium-awaiting-approved-free
